@@ -1,0 +1,28 @@
+{
+  "compilerOptions": {
+    "target": "ES2017",
+    "lib": [ "dom", "dom.iterable", "esnext" ],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": false,              // strict 모드 전체 끄기
+    "noEmit": true,               // 빌드 시 JS 파일 생성 안 함
+    "incremental": true,
+    "module": "esnext",
+    "esModuleInterop": true,
+    "moduleResolution": "node",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "preserve",
+    "baseUrl": ".",               // 경로 alias 기준
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "paths": {
+      "@/*": [ "./src/*" ]        // src 폴더를 @로 참조 가능
+    }
+  },
+  "include": [ "**/*.ts", "**/*.tsx", "next-env.d.ts", ".next/types/**/*.ts", "src/components/ErrorPage/SXErrorBoundary.tsx" ],
+  "exclude": [ "node_modules", ".next" ]
+}

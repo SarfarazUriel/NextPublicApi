@@ -1,0 +1,196 @@
+body {
+  font-family: 'Pretendard', sans-serif;
+}
+.dx-theme-material .dx-widget {
+  font-family: 'Pretendard', sans-serif;
+}
+.dx-checkbox.dx-state-focused .dx-checkbox-icon {
+    border-color: #3b82f6;
+}
+// ------------------------------
+// 🚀 login.scss
+// ------------------------------
+.login-body {
+    background: #f2f2f2;
+    display: block;
+    place-items: center;
+
+    .corp-select {
+        position: absolute;
+        margin: 20px 0px 0px 0px;
+        right: 30px;
+        width: 200px !important;
+        min-width: 200px !important;
+        max-width: 200px !important;
+
+        .dx-selectbox {
+            width: 200px !important;
+        }
+
+        .dx-texteditor-container .dx-icon-clear {
+            font-size: 15px;
+        }
+    }
+    /* Devextreme */
+    input:-internal-autofill-selected {
+    appearance: menulist-button;
+    background-image: none !important;
+    background-color: transparent !important;
+    color: fieldtext !important;
+    }
+    .dx-texteditor-input,
+    .dx-texteditor-container {
+    background-color: #ffffff00 !important; /* → transparent */
+    background-image: none !important;
+    box-shadow: none !important;
+    border-color: #cccccc00 !important;
+    font-family: 'Pretendard', sans-serif;
+    }
+    input:-webkit-autofill {
+    background-color: #fff !important;
+    box-shadow: 0 0 0px 1000px white inset !important;
+    -webkit-box-shadow: 0 0 0px 1000px white inset !important;
+    }
+    .dx-texteditor.dx-editor-outlined {
+    overflow: visible !important; /* 잘림 방지 */
+    border-radius: 4px !important;
+    }
+    .dx-texteditor.dx-editor-outlined .dx-texteditor-input {
+        padding: 11px 12px;
+        font-family: 'Pretendard', sans-serif;
+        color: #4b5563;
+        font-weight: 500;
+        border-radius: 4px;
+        background-color: #fff !important;
+    }
+
+    .login-container {
+        font-family: 'Pretendard', sans-serif;
+        background: #ffffff;
+        margin: 0 auto;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        box-shadow: 0 4px 12px #00000014;
+        padding: 50px 40px 40px 40px;
+        border-radius: 10px;
+
+        .logo {
+            text-align: center;
+
+            img {
+                margin-bottom: 8px;
+            }
+        }
+
+        .idpw {
+            .dx-show-invalid-badge {
+                 margin-bottom: 7px;
+                 width: 450px;
+            }
+        }
+
+        .login-bottom-contents {
+            display: grid;
+            width: 100%;         
+           
+            .loginchk {
+                display: flex;
+                align-items: center;
+                margin-bottom: 30px;
+
+                p {
+                    padding-left: 7px;
+                    padding-top: 3px;
+                    color: #787F8C;
+                    font-size: 13px;
+                    font-weight: 600;
+                    font-family: 'Pretendard', sans-serif;
+                }
+            }
+
+            .loginbtn1 {
+                
+                button {
+                    font-weight: 500;
+                    width: 100%;
+                    height: 42px;
+                    background: #ff3d3d;
+                    /* background: #3b82f6; */
+                    color: #ffffff;
+                    border: none;
+                    border-radius: 4px;
+                    margin-bottom: 3px;
+                    font-family: 'Pretendard', sans-serif;
+                    cursor: pointer;    
+                    
+                    span {
+                        font-size: 14px;
+                    }
+                }      
+                button:hover {
+                    background-color: #da0202a9 !important;
+                }          
+            }
+            .loginbtn2 {
+                display: grid;
+                
+                button {
+                    border-radius: 4px;
+                    padding: 5px 6px 2px 6px !important;
+                    margin-top: 5px;
+                    -webkit-box-align: center;
+                    align-items: center;
+                    display: flex;
+                    flex-direction: row;
+                    border: none;
+                    cursor: pointer;
+                    font-weight: bold;
+                    background: #e5e5e5;
+                    color: #676d79;
+                    font-family: 'Pretendard', sans-serif;
+                    
+                    img {
+                        background: #ffffff;
+                        padding: 3px 5px;
+                        border-radius: 3px;
+                    }
+                    span {
+                        width: 100%;
+                        text-align: center;
+                        margin-left: -29px;
+                        margin-top: -5px;
+                        color: #252525;
+                        font-size: 14px;
+                        font-weight: 500;
+                    }                    
+                }      
+                button:hover {
+                    background-color: #d0d0d0;
+                }
+            }
+        }
+    }
+}
+
+.dx-swatch-dark {
+     .login-body .login-container {
+        background: #333437;
+    }
+    .login-body .login-container .login-bottom-contents .loginbtn2 button {
+        background-color: #252525;
+        color: #ffffff;
+    }
+    .login-body .dx-texteditor.dx-editor-outlined .dx-texteditor-input {
+        background-color: #292929 !important;
+        background: #292929 !important;
+        color: #ffffff;
+    }
+    .login-body input:-webkit-autofill {
+        -webkit-box-shadow: 0 0 0px 1000px #292929 inset !important;
+    }
+    .login-body .login-container .login-bottom-contents .loginbtn2 button span {
+        font-weight: 500;
+    }
+}

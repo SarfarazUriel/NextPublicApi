@@ -1,0 +1,268 @@
+body{
+ -ms-overflow-style: none;
+ }
+ 
+::-webkit-scrollbar {
+  display: none;
+}
+.main-content {
+    .content {
+
+        /* 내 정보 */
+        .user-card {
+            text-align: center;
+
+            &__photo {
+                width: 80px;
+                height: 80px;
+                margin: 10px auto 12px;
+                border-radius: 50%;
+                overflow: hidden;
+                background-color: #f2f2f2;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+
+                img {
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                }
+            }
+
+            &__info {
+                margin-bottom: 16px;
+            }
+
+            &__name {
+                font-size: 17px;
+                font-weight: 600;
+                color: #000000;
+            }
+
+            &__department {
+                font-size: 14px;
+                color: #8A969C;
+                padding-top: 3px;
+                font-weight: 500;
+            }
+
+            &__stats {
+                list-style: none;
+                padding: 0;
+                margin: 0;
+                text-align: left;
+            }
+
+            &__stat {
+                display: flex;
+                justify-content: space-between;
+                padding: 3px 0;
+                font-size: 14px;
+                font-weight: 500;
+                color: #333333;
+            }
+
+            &__label {
+                color: #333333;
+                font-weight: 500;
+                font-size: 14px;
+            }
+
+            &__value {
+                font-weight: 400;
+                color: #8A969C;
+
+                &--highlight {
+                color: #3B82F6;
+                font-weight: 500;
+                }
+            }
+        }
+
+
+        /* 게시판 최근글 */
+        .board {
+            padding: 12px 5px 0px 5px;
+            height: 84%;
+            overflow-y: auto;
+
+            .board_list {
+                padding: 4px 0px;
+                cursor: pointer;
+                font-weight: 500;
+
+                .excerpt {
+                    font-size: 14px;
+                    color: #333333;
+                }
+                .meta {
+                    padding-top: 3px;
+                    font-size: 13px;
+                    color: #A8ADAF;
+                }
+            }
+        }
+
+        /* 최근 로그인 정보 */
+        .login-info {
+            height: 28px;
+            margin-bottom: 12px;
+            font-size: 14px;
+            color: #333333;
+            border-bottom: 1px solid #e3e3e3;
+            display: flex;
+            font-weight: 500;            
+        }
+        .login-info__item {
+                font-size: 11px;
+                color: #333333;
+                display: flex;
+                padding-bottom: 7px;
+
+                .login-info__date {
+                    width: 40%;
+                }
+                .login-info__ip {
+                    width: 40%;
+                    color: #8A969C;                    
+                }
+                .login-info__user {
+                    width: 25%;
+                }
+            }
+
+        /* 공통 */
+        .widget-container {
+            height: 100%;
+
+            .mark {
+                height: 100%;
+            }
+        }
+        .draggable {
+            height: 100%;
+            overflow-y: auto;
+        }
+
+        .main_tit {
+            font-size: 16px;
+            font-weight: bold;
+            padding-bottom: 10px;
+            color: #333333;
+        }
+
+        .dx-tabs {
+            border-bottom: 1px solid #f0f0f0;
+        }
+        .dx-tabs-wrapper {
+            display: block !important;
+
+            .dx-tab-text-span {
+                font-size: 15px !important;
+                font-weight: 600 !important;
+                color: #333333;
+            }          
+            .dx-tab-text-span-pseudo {
+                font-size: 15px !important;
+                font-weight: 500 !important;
+                color: #8a969c;
+            }     
+        }        
+    }
+
+
+    /* Dev */
+    .dx-tab {
+        padding-left: 0px !important;
+        padding-right: 0px !important;
+    }
+    .dx-tabs-styling-mode-primary .dx-tab.dx-state-focused {
+        background-color: transparent;
+    }
+    .dx-tabs-styling-mode-primary.dx-tab-indicator-position-bottom .dx-tab-selected.dx-state-focused::after, .dx-tabs-styling-mode-primary.dx-tab-indicator-position-bottom .dx-tab-selected::after {
+        background-color: #080808;
+    }
+    .dx-tabs-styling-mode-primary .dx-tab.dx-state-hover {
+        background-color: transparent;
+    }
+    .dx-tabs-styling-mode-primary .dx-tab.dx-state-active {
+        background-color: transparent;
+    }
+}
+
+
+/* Darkmode */
+.dx-swatch-dark {
+
+    .header-component {
+        box-shadow: 0 2px 11px rgb(73 73 73 / 41%);
+    }
+
+    .main {
+        background: #292929 !important;
+    }
+
+    .section {
+        background-color: #373737 !important;
+
+        .main_tit {
+            span {
+                color: #ffffff;
+            }
+        }
+    }
+
+    .main-content {
+
+        .content {
+            .dx-tabs {
+                border-bottom: 1px solid #4f4f4f;
+            }
+            .dx-tabs-wrapper {
+                background-color: #373737;
+            }
+            .dx-tabs-wrapper .dx-tab-text-span {
+                color: #ffffff;
+            }
+            .dx-tabs-wrapper .dx-tab-text-span-pseudo {
+                color: #a5a5a5;
+            }
+            .board .board_list .excerpt {
+                color: #ffffff;
+            }
+            .user-card__name {
+                color: #ffffff;
+            }
+            .user-card__department {
+                color: #a8adaf;
+            }
+            .user-card__label {
+                color: #ffffff;
+                font-weight: 400;
+            }
+            .user-card__value {
+                color: #a8adaf;
+            }
+            .user-card__value--highlight {
+                color: #4d8cff !important;
+            }
+            .login-info {
+                color: #ffffff;
+            }
+            .login-info__item {
+                color: #ffffff;
+            }
+            .login-info__item .login-info__ip {
+                color: #a8adaf;
+            }
+            .react-grid-item > .react-resizable-handle::after {
+                border-right: 2px solid rgb(255 255 255 / 70%) !important;
+                border-bottom: 2px solid rgb(255 255 255 / 70%) !important;
+            }
+        }
+    }  
+}
+.dx-swatch-dark .dx-tabs-styling-mode-primary.dx-tab-indicator-position-bottom .dx-tab-selected.dx-state-focused::after, .dx-swatch-dark .dx-tabs-styling-mode-primary.dx-tab-indicator-position-bottom .dx-tab-selected::after {
+    background-color: #3971ff;
+}
